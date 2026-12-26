@@ -2,12 +2,12 @@
   "name": "ウィスコンシンカードソーティングタスク - FNT",
   "short_name": "WCST Training",
   "description": "認知的柔軟性とセットシフティング能力を鍛える神経科学的トレーニングアプリ",
-  "start_url": "https://hokutomiyazaki-arch.github.io/Wisconsin-Card-Sorting-Task-Game/index.html",
+  "start_url": "https://hokutomiyazaki-arch.github.io/Wisconsin-Card-Sorting-Task-Game/ykkse3/index.html",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#667eea",
-  "scope": "https://hokutomiyazaki-arch.github.io/Wisconsin-Card-Sorting-Task-Game/",
+  "scope": "https://hokutomiyazaki-arch.github.io/Wisconsin-Card-Sorting-Task-Game/ykkse3/",
   "icons": [
     {
       "src": "icons/icon-192.png",
