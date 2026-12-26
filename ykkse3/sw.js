@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wcst-v1.0.1-gate1';
+const CACHE_NAME = 'wcst-v1.0.1-gate2';
 const urlsToCache = [
   './',
   './index.html',
